@@ -1,0 +1,20 @@
+name: Scanner3D
+targets:
+  Scanner3D:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - Scanner3DApp.swift
+    info:
+      path: Info.plist
+      properties:
+        NSCameraUsageDescription: A câmera é usada para escanear em 3D.
+        UILaunchScreen: {}
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.prototipo.scanner3d
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
